@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>adoption</title>
+
+<style>
+header{
+    background-color: #ffb6b9;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size:30px;
+}
+
+body {
+    margin: 0; 
+    background-image: url(bgad.jpeg);     
+}
+
+.box1, .box2, .box3{
+    position: relative;
+    height: 400px;
+    border: 2px dashed purple;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.box1{
+    background-image: url(acat1.jpeg);
+    background-size: 600px 350px; 
+}
+
+.box2{
+    background-image: url(adoptiondog.jpeg);
+    background-size: 600px 360px; 
+}
+
+.box3{
+    background-image: url(diva.jpeg);
+    background-size: 600px 360px; 
+}
+
+.h2{
+    margin-top:55px;
+    text-align: left;
+    font-size:25px;
+    margin-left:15px;
+    color:rgb(113, 35, 122);
+}
+
+.h1{
+    font-size: 50px;
+    text-align: center;
+}
+
+/* 🔥 BUTTON STYLE */
+.adopt-btn{
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 12px 20px;
+    background-color: #ffb6b9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.adopt-btn:hover{
+    background-color: #e89aa0;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🤍 ADOPT MEEEE 🤍</h1>
+</header>
+
+<section>
+    <h2 class="h1">Meet a few of our pets</h2>
+</section>
+
+<section class="box1">
+    <h1 class="h2">
+        Name: Angel
+        <p>Age: 8 months old</p>
+        <p>vaccinated</p>
+        <p>She loves treats along with her <br>personal space</p>
+    </h1>
+
+<button class="adopt-btn" onclick="goToLogin()">Adopt Me 🐾</button></section>
+
+<br>
+
+<section class="box2">
+    <h1 class="h2">
+        Name: Jerry
+        <p>Age: 4 months old</p>
+        <p>vaccinated</p>
+        <p>He is loving and loves to play <br>dress up</p>
+    </h1>
+
+<button class="adopt-btn" onclick="goToLogin()">Adopt Me 🐾</button></section>
+
+<br>
+
+<section class="box3">
+    <h1 class="h2">
+        Name: Larry
+        <p>Age: 6 months old</p>
+        <p>vaccinated</p>
+        <p>Want a partner for the best pictures? <br>look no more.</p>
+    </h1>
+
+<button class="adopt-btn" onclick="goToLogin()">Adopt Me 🐾</button></section>
+
+<script>
+function adoptPet(petName) {
+
+    // Check login
+    if (localStorage.getItem("loggedIn") !== "true") {
+        
+        // Save message
+        localStorage.setItem("adoptMessage", "Please login to adopt " + petName);
+
+        // Redirect to login
+        window.location.href = "login.html";
+
+    } else {
+        alert("🎉 Congratulations! You adopted " + petName + " 🐾");
+    }
+}
+</script>
+
+<script>
+function goToLogin() {
+  window.location.href = "login.html";
+}
+</script>
+</body>
+</html>

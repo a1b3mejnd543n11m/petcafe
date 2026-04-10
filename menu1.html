@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>menu</title>
+        <style>
+            header{
+                background-color: #ffb6b9;
+                padding: 10px;
+                color: white;
+                text-align: center;
+                font-size:30px;
+            }
+            body{
+                font-family: Arial, sans-serif;
+                margin: 0;
+                background-color: #fffaf0;
+                text-align: center;
+            }
+            .box-left{
+                margin-top:40px;
+                margin-left:340px;
+                width:800px;
+                height:400px;
+                background-color: #fad4d5;
+                color:#090101;
+                font-size: 22px;
+                border: solid 5px #8a5757;  
+                background-image: "drinks.jpeg"; 
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                
+            }
+            .menu-pic {
+                background-image: url("drinks.jpeg"); /* your image */
+                background-size: cover;
+                background-position: center;
+                padding: 80px 0;
+                position: relative;
+            }
+            .menu-pic::before{
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: rgba(255, 250, 240, 0.65);
+                z-index: 0;
+            }
+            .menu-pic .box-left{
+                 position: relative;
+                 z-index: 1;
+            }
+
+            .cake-pic {
+                background-image: url("cakes.jpeg"); 
+                background-size: cover;
+                background-position: center;
+                padding: 80px 0;
+                position: relative;
+            }
+            .cake-pic::before{
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: rgba(255, 250, 240, 0.65);
+                z-index: 0;
+            }
+            .cake-pic .box-left{
+                 position: relative;
+                 z-index: 1;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Menu 🍬</h1>
+            <h4> Eat | Pet | Smile </h4>
+        </header>
+        <section class="menu-pic">
+            <div class="box-left">            
+            <h1>Drinks</h1>
+            <p>☕ boba - Rs.100</p>
+            <p>☕ tea - Rs.50</p>
+            <p>☕ coffee - Rs.75</p>
+            <p>☕ lemonade - Rs.65</p>
+            <p>☕ hot chocolate - Rs.45</p>
+            <p>☕ green tea - Rs.30</p>
+            </div>
+
+        </section>
+        <section class="cake-pic">
+            <div class="box-left">            
+            <h1>Cakes</h1>
+            <p>🎂 cheesecake - Rs.200</p>
+            <p>🎂 red velvet - Rs.150</p>
+            <p>🎂 black forest - Rs.100</p>
+            <p>🎂 butterscotch - Rs.250</p>
+            <p>🎂 chocolate tart - Rs.145</p>
+            <p>🎂 chiffon cake - Rs.300</p>
+            </div>
+
+        </section>
+    </body>
+    
+</html>

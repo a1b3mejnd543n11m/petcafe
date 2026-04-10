@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rate Us - Sashè Pet Café</title>
+
+<!-- React CDN -->
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  background-image: url("bgp.jpeg");
+  background-size: cover;
+}
+
+header {
+  background-color: #ffb6b9;
+  padding: 30px;
+  color: white;
+}
+
+.container {
+  background-color: rgba(255, 240, 245, 0.95);
+  margin: 40px auto;
+  padding: 20px;
+  width: 80%;
+  border-radius: 15px;
+}
+
+.stars span {
+  font-size: 35px;
+  cursor: pointer;
+}
+
+textarea {
+  width: 80%;
+  height: 100px;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #ffb6b9;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.review {
+  background-color: #fff0f5;
+  margin: 15px auto;
+  padding: 15px;
+  width: 70%;
+  border-radius: 10px;
+  border-left: 5px solid #ffb6b9;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>⭐ Rate Us ⭐</h1>
+  <p>We’d love your feedback 🐾</p>
+</header>
+
+<div id="root"></div>
+
+<script type="text/babel">
+
+function RateUs() {
+
+  const [rating, setRating] = React.useState(0);
+  const [comment, setComment] = React.useState("");
+  const [reviews, setReviews] = React.useState([
+    "⭐⭐⭐⭐⭐ - Absolutely loved the vibe! The pets are so friendly!",
+    "⭐⭐⭐⭐⭐ - Best place to relax with coffee and cute animals!",
+    "⭐⭐⭐⭐ - Reading + pets = perfect combo!",
+    "⭐⭐⭐⭐⭐ - The cutest café ever! Will visit again!"
+  ]);
+
+  const submitReview = () => {
+    if (rating === 0 || comment.trim() === "") {
+      alert("Please give rating and comment!");
+      return;
+    }
+
+    const newReview = "⭐".repeat(rating) + " - " + comment;
+
+    setReviews([newReview, ...reviews]); // add on top
+    setComment("");
+    setRating(0);
+  };
+
+  return (
+    <div className="container">
+
+      <h2>Give Your Rating</h2>
+
+      <div className="stars">
+        {[1,2,3,4,5].map(num => (
+          <span 
+            key={num}
+            onClick={() => setRating(num)}
+            style={{ color: num <= rating ? "gold" : "gray" }}
+          >
+            ★
+          </span>
+        ))}
+      </div>
+
+      <p>You rated: {rating} ⭐</p>
+
+      <h2>Leave a Comment</h2>
+
+      <textarea
+        value={comment}
+        onChange={(e) => setComment(e.target.value)}
+        placeholder="Write your experience..."
+      ></textarea>
+
+      <br />
+
+      <button onClick={submitReview}>Submit</button>
+
+      <h2>💬 What our customers say</h2>
+
+      {reviews.map((rev, index) => (
+        <div className="review" key={index}>
+          {rev}
+        </div>
+      ))}
+
+      <br />
+
+      <button onClick={() => window.location.href="sashé.html"}>
+        ⬅ Back to Café
+      </button>
+
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<RateUs />);
+
+</script>
+
+</body>
+</html>

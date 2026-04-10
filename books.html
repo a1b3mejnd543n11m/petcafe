@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Books - Sashè Pet Café</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  background-image: url("bgp.jpeg");
+  background-size: cover;
+}
+
+header {
+  background-color: #ffb6b9;
+  padding: 30px;
+  color: white;
+}
+
+.container {
+  background-color: rgba(255, 240, 245, 0.95);
+  margin: 40px auto;
+  padding: 20px;
+  width: 80%;
+  border-radius: 15px;
+}
+
+.book {
+  background-color: #fff0f5;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.book img {
+  width: 150px;
+  height: 220px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #ffb6b9;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>📚 Welcome to Our Cozy Reading Corner</h1>
+  <p>Relax • Read • Enjoy with pets 🐾</p>
+</header>
+
+<div class="container">
+
+  <h2>✨ Handpicked Books for You ✨</h2>
+
+  <div class="book">
+    <img src="alchemist.jpeg" alt="Book">
+    <h3>The Alchemist</h3>
+    <p>A beautiful story about dreams and destiny.</p>
+  </div>
+
+  <div class="book">
+    <img src="hp.jpg" alt="Book">
+    <h3>Harry Potter</h3>
+    <p>Magical adventures with friendship and courage.</p>
+  </div>
+
+  <div class="book">
+    <img src="ah.jpg.jpg" alt="Book">
+    <h3>Atomic Habits</h3>
+    <p>Build good habits and improve your life.</p>
+  </div>
+
+  <div class="book">
+    <img src="ikigai.jpg" alt="Book">
+    <h3>Ikigai</h3>
+    <p>Find your purpose and happiness.</p>
+  </div>
+
+  <br>
+
+  <h2>🐾 Enjoy reading with our furry friends!</h2>
+
+  <button onclick="goBack()">⬅ Back to Café</button>
+
+</div>
+
+<script>
+function goBack() {
+  window.location.href = "sashé.html";
+}
+</script>
+
+</body>
+</html>

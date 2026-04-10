@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+  <title>Sashé-Pet Café</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fffaf0;
+      text-align: center;
+      background-image: url("bgp.jpeg"); 
+      background-size: cover;
+      background-position: center;
+      position: relative;
+            
+    }
+
+    header {
+      background-color: #ffb6b9;
+      padding: 50px;
+      color: white;
+    }
+    .cat-pic {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffb6b9;
+  display: block;
+  margin: 25px auto;
+  }
+  .pics{
+    width:200px;
+    height:300px;
+    border-radius:10%;
+    border: 5px solid #ffb6b9;
+    display: block;
+  margin-left: auto;
+  margin-right: 40px;
+  }
+  .collage {
+  position: relative;
+  width: 520px;
+  height: 380px;
+  margin: 50px auto;
+}
+
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffb6b9;
+  background: #fff;
+}
+
+.circle.big {
+  width: 220px;
+  height: 220px;
+  top: 20px;
+  left: 40px;
+}
+
+.circle.medium {
+  width: 160px;
+  height: 160px;
+  top: 60px;
+  left: 260px;
+}
+
+.circle.small {
+  width: 120px;
+  height: 120px;
+  bottom: 0;
+  right: 0;
+}
+.circle.xsmall {
+  width: 90px;
+  height: 90px;
+  top: 60px;
+  right: 10px;
+}
+.circle.lsmall{
+  width:100px;
+  height:100px;
+  top:100px;
+  left:0px
+}
+.circle.tiny {
+  width: 70px;
+  height: 70px;
+  bottom: 40px;
+  left: 60px;
+}
+
+.circle.large-left {
+  width: 180px;
+  height: 180px;
+  bottom: 20px;
+  left: 140px;
+}
+
+
+.circle.dog {
+  z-index: 1;   
+}
+
+.circle.cat-main {
+  z-index: 3;   
+}
+
+.circle.cat-small {
+  z-index: 2;   
+}
+.circle.behind {
+  z-index: 0;
+}
+
+.circle.front {
+  z-index: 4;
+}
+.dark {
+  background-color: #121212 !important;
+  color: #ffffff;
+}
+
+.dark header {
+  background-color: #333 !important;
+}
+
+.dark nav {
+  background-color: #222 !important;
+}
+
+.dark .box {
+  background-color: #1e1e1e !important;
+}
+
+
+nav {
+      background-color: #ffe0e6;
+      padding: 10px;
+    }
+
+    nav a {
+      margin: 10px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 30px;
+    }
+
+    .menu {
+      background-color: #fff0f5;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    
+
+    footer {
+      background-color: #ffb6b9;
+      color: white;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    .about-section {
+  position: relative;
+  padding: 80px 30px;
+  background-image: url("bg.jpeg"); 
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 250, 240, 0.60); 
+  z-index: 0;
+}
+.catr{
+  width:320px;
+  height:320px;
+  border: 5px solid  #ffb6b9;
+  border-radius: 50%;
+}
+
+
+.about-content {
+  position: relative;
+  z-index: 1;
+}
+.fun{
+  color: #faa9ac;
+}
+.box{
+    background-color: #fff0f5;
+      margin: 25px auto ;
+      padding: 10px;
+      width: 55%;
+      max-width: 700px;
+      border-radius: 20px;
+      border: solid 5px  #efcfed;
+
+
+}
+.h1{
+  font-size:35px;
+  color:#e22168
+}
+.h2{
+  font-size: 40px;
+  color:#fffaf0
+}
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🐾 Sashè-Pet Café 🐾</h1>
+    <p>Coffee • Pets • Happiness</p>
+  </header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="menu1.html">Menu</a>
+  <a href="visit.html">Visit Us</a>
+  <a href="adoption.html">Adoption</a>
+  <a href="signup.html">Sign Up</a>
+  <a href="rate.html">Rate Us</a>
+
+  <button onclick="toggleMode()">🌙</button>
+</nav>
+<section id="about" class="about-section">
+  <div class="about-content">
+    <h2>About Us</h2>
+    <h1>
+      Welcome to Sashè Pet Café!  
+      Enjoy delicious coffee while spending time with friendly cats and dogs.
+    </h1>
+
+    <div class="collage">
+  <div class="collage">
+
+ 
+  <img src="catmain.jpeg" class="circle big dog behind" alt="Dog">
+  <img src="dogmain.jpeg" class="circle medium cat-main front" alt="Cat">
+  <img src="cat.jpeg" class="circle small cat-small" alt="Kitten">
+  <img src="cat1.jpeg" class="circle xsmall" alt="Pet">
+  <img src="dog.jpeg" class="circle tiny" alt="Pet">
+  <img src="cat2.jpeg" class="circle large-left" alt="Pet">
+  <img src="doggy.jpeg" class="circle lsmall" alt="Pet">
+
+</div>
+    </section>
+    
+
+<section class="fun">
+  <h1 class="h1">Wondering What To Do Here???</h1>
+</section>
+<section class="box">
+  <h2>Read a book</h2>
+
+  <button onclick="goToBooks()" style="
+    padding: 10px 20px;
+    background-color: #ffb6b9;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+  ">
+    📚 Explore Books
+  </button>
+
+  <br><br>
+
+  <img src="reading cat.jpeg" class="catr">
+</section>
+<section class="box">
+  <h2>sip on a drink while listening to our amazing playlist<h2>
+  <img src="musicdog.jpeg" class="catr">
+</section>
+<section class="box">
+  <h2>and most importanlty to pet these cuties<h2>
+  <img src="cutedog.jpeg" class="catr">
+</section>
+
+<section class="box">
+  <h2>maybe even make them your own<h2>
+  <img src="catwithu.jpeg" class="catr">
+</section>
+<footer>
+  <h2>Ratings</h2>
+  <p>⭐⭐⭐⭐⭐</p>
+  <p>Calicut | Bangalore | Mumbai | Delhi | Chennai</p>
+</footer>
+
+  <script>
+function goToBooks() {
+  window.location.href = "books.html";
+}
+</script>
+<script>
+function toggleMode() {
+  document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
